@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI-инструменты — Ирина</title>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;700&family=Onest:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#080B14;color:#fff;font-family:'Onest',sans-serif;min-height:100vh}
+body::before{content:'';position:fixed;inset:0;background:radial-gradient(ellipse at 20% 20%,rgba(0,180,255,.08) 0%,transparent 60%),radial-gradient(ellipse at 80% 80%,rgba(120,60,255,.08) 0%,transparent 60%);pointer-events:none;z-index:0}
+.wrap{position:relative;z-index:1;max-width:480px;margin:0 auto;padding:40px 20px 60px}
+
+/* HEADER */
+.header{text-align:center;margin-bottom:48px}
+.header-icon{font-size:48px;margin-bottom:16px}
+.header h1{font-family:'Unbounded',sans-serif;font-size:22px;font-weight:700;margin-bottom:12px;background:linear-gradient(90deg,#fff 60%,#00B4FF);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.header p{font-size:14px;color:rgba(255,255,255,.5);line-height:1.7}
+
+/* INTRO */
+.intro{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:20px;padding:20px 22px;margin-bottom:36px;font-size:14px;line-height:1.8;color:rgba(255,255,255,.75)}
+.intro strong{color:#00B4FF}
+
+/* SECTION LABEL */
+.section-label{font-family:'Unbounded',sans-serif;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.3);margin-bottom:14px;padding-left:4px}
+
+/* TOOL CARD */
+.tool{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:20px;padding:22px;margin-bottom:14px;transition:all .2s ease}
+.tool:hover{border-color:rgba(0,180,255,.2);background:rgba(0,180,255,.05)}
+.tool-header{display:flex;align-items:center;gap:14px;margin-bottom:12px}
+.tool-icon{width:48px;height:48px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0}
+.t-blue{background:rgba(0,180,255,.15)}
+.t-purple{background:rgba(123,60,255,.15)}
+.t-green{background:rgba(0,220,130,.15)}
+.t-orange{background:rgba(255,140,0,.15)}
+.t-pink{background:rgba(255,80,150,.15)}
+.tool-name{font-family:'Unbounded',sans-serif;font-size:14px;font-weight:600}
+.tool-tag{display:inline-block;background:rgba(0,180,255,.12);border:1px solid rgba(0,180,255,.2);border-radius:100px;padding:3px 10px;font-size:11px;color:#00B4FF;margin-top:3px}
+.tool-desc{font-size:14px;color:rgba(255,255,255,.65);line-height:1.7;margin-bottom:14px}
+.tool-use{font-size:13px;color:rgba(255,255,255,.4);font-style:italic}
+.tool-use span{color:rgba(255,255,255,.7);font-style:normal}
+
+/* HIGHLIGHT BOX */
+.highlight{background:linear-gradient(135deg,rgba(0,180,255,.1),rgba(123,60,255,.1));border:1px solid rgba(0,180,255,.2);border-radius:20px;padding:22px;margin:32px 0}
+.highlight h3{font-family:'Unbounded',sans-serif;font-size:13px;font-weight:600;margin-bottom:10px;color:#00B4FF}
+.highlight p{font-size:14px;line-height:1.7;color:rgba(255,255,255,.75)}
+
+/* DIVIDER */
+.divider{height:1px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.06),transparent);margin:28px 0}
+
+/* CTA */
+.btn-cta{display:flex;align-items:center;justify-content:center;gap:10px;background:linear-gradient(135deg,#00B4FF,#7B3CFF);border-radius:16px;padding:18px;text-decoration:none;color:#fff;font-family:'Unbounded',sans-serif;font-size:13px;font-weight:600;margin-top:8px;box-shadow:0 8px 32px rgba(0,180,255,.2)}
+
+/* FOOTER */
+.footer{text-align:center;font-size:12px;color:rgba(255,255,255,.15);margin-top:40px}
+.back-btn{display:flex;align-items:center;justify-content:center;gap:8px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);border-radius:12px;padding:12px;text-decoration:none;color:rgba(255,255,255,.5);font-size:13px;margin-bottom:28px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <a href="https://irinaschvecbo-coder.github.io/irina-nav" class="back-btn">← Назад к навигации</a>
+
+  <div class="header">
+    <div class="header-icon">🤖</div>
+    <h1>AI-инструменты которые я использую</h1>
+    <p>Без лишнего — только то что реально работает в моей работе каждый день</p>
+  </div>
+
+  <div class="intro">
+    Я не покупаю кучу подписок. Все нейросети у меня <strong>в одном месте</strong> — плачу только за то что использую. Ниже разобрала каждый инструмент и для чего он мне нужен.
+  </div>
+
+  <!-- ТЕКСТЫ -->
+  <div class="section-label">✍️ Тексты и ответы на любые вопросы</div>
+
+  <div class="tool">
+    <div class="tool-header">
+      <div class="tool-icon t-green">💬</div>
+      <div>
+        <div class="tool-name">ChatGPT</div>
+        <div class="tool-tag">тексты</div>
+      </div>
+    </div>
+    <div class="tool-desc">Пишу посты, придумываю идеи для контента, задаю любые вопросы. Работает как умный помощник который всегда под рукой.</div>
+    <div class="tool-use">Использую для: <span>посты, описания, идеи, ответы на вопросы</span></div>
+  </div>
+
+  <div class="tool">
+    <div class="tool-header">
+      <div class="tool-icon t-orange">🧠</div>
+      <div>
+        <div class="tool-name">Claude</div>
+        <div class="tool-tag">тексты</div>
+      </div>
+    </div>
+    <div class="tool-desc">Когда нужен более развёрнутый и вдумчивый ответ. Отлично разбирает сложные вопросы и пишет длинные тексты без воды.</div>
+    <div class="tool-use">Использую для: <span>длинные тексты, анализ, сложные задачи</span></div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- КАРТИНКИ -->
+  <div class="section-label">🖼 Картинки и визуал</div>
+
+  <div class="tool">
+    <div class="tool-header">
+      <div class="tool-icon t-pink">🍌</div>
+      <div>
+        <div class="tool-name">Nano Banana</div>
+        <div class="tool-tag">изображения</div>
+      </div>
+    </div>
+    <div class="tool-desc">Генерирую картинки для постов, обложки, аватары. Умеет писать русский текст прямо на изображении — это редкость среди нейросетей.</div>
+    <div class="tool-use">Использую для: <span>картинки к постам, обложки, AI-аватар</span></div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- ВИДЕО -->
+  <div class="section-label">🎬 Видео и клипы</div>
+
+  <div class="tool">
+    <div class="tool-header">
+      <div class="tool-icon t-blue">🎥</div>
+      <div>
+        <div class="tool-name">Kling</div>
+        <div class="tool-tag">видео</div>
+      </div>
+    </div>
+    <div class="tool-desc">Генерирую короткие видео из текста или картинки. Результат реалистичный — можно использовать для клипов и рилс.</div>
+    <div class="tool-use">Использую для: <span>клипы, анимации, видеоконтент</span></div>
+  </div>
+
+  <div class="tool">
+    <div class="tool-header">
+      <div class="tool-icon t-purple">✨</div>
+      <div>
+        <div class="tool-name">Seedance</div>
+        <div class="tool-tag">видео</div>
+      </div>
+    </div>
+    <div class="tool-desc">Ещё один инструмент для генерации видео. Использую когда хочу другой стиль или Kling не даёт нужный результат.</div>
+    <div class="tool-use">Использую для: <span>видеоклипы, альтернативный стиль</span></div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- AI BOX -->
+  <div class="highlight">
+    <h3>💡 Как я экономлю на всём этом</h3>
+    <p>Все эти инструменты я использую через один Telegram-бот — <strong>AI BOX</strong>. Там собраны 70+ нейросетей в одном месте. Плачу только за то что использую — никаких отдельных подписок.</p>
+    <a href="https://t.me/myaiboxbot?start=ref_UXJG2DTG" target="_blank" style="display:flex;align-items:center;justify-content:center;gap:8px;background:rgba(0,180,255,.15);border:1px solid rgba(0,180,255,.3);border-radius:12px;padding:14px;text-decoration:none;color:#00B4FF;font-size:14px;font-weight:500;margin-top:16px">🤖 Попробовать AI BOX →</a>
+  </div>
+
+  <div class="divider"></div>
+
+  <div class="section-label">🎁 Хочешь попробовать?</div>
+  <a href="https://vk.me/irina_zarabotok_ai" class="btn-cta">
+    Напиши мне СТАРТ — расскажу подробнее
+  </a>
+
+  <div class="footer">Ирина | Зарабатываю дома с AI и детьми</div>
+</div>
+</body>
+</html>
